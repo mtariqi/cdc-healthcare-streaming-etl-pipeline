@@ -5,6 +5,7 @@
 ![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Apache_Airflow-Orchestration-017CEE?logo=apacheairflow&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-7B42BC?logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-S3_%7C_IAM_%7C_Redshift-FF9900?logo=amazonaws&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?logo=githubactions&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-F7931E?logo=scikitlearn&logoColor=white)
 ![Domain](https://img.shields.io/badge/Domain-Healthcare-success)
@@ -275,18 +276,17 @@ terraform apply
 - [ ] Kafka streaming ingestion
 - [ ] Great Expectations for declarative data quality
 - [ ] MLflow model tracking and registry
-- [ ] Airflow production deployment
 - [ ] Kubernetes orchestration
-- [ ] CI/CD pipeline with GitHub Actions
 
 ---
 
 ## Author
 
-**Tariqul Islam**
+**Md Tariqul Islam**
 Data Scientist · Data Engineer · Bioinformatics Researcher
 
 Specializations: Healthcare Analytics · Data Engineering · Machine Learning · Cloud Computing · Bioinformatics · MLOps
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?logo=github&logoColor=white)](https://github.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mtariqi.github.io-0A0F1E?logo=githubpages&logoColor=5DD3A5)](https://mtariqi.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/mdtariqulscired)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?logo=github&logoColor=white)](https://github.com/mtariqi)
