@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : cdc-healthcare-streaming-etl-pipeline
+# File        : src/ml_model.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 import pandas as pd
 from sqlalchemy import create_engine
 from sklearn.model_selection import train_test_split

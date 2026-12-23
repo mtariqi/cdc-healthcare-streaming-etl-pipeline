@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : cdc-healthcare-streaming-etl-pipeline
+# File        : src/run_all.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 from main import run_pipeline
 from bi_dashboard import generate_bi_summary
 from monitoring import run_public_health_monitoring

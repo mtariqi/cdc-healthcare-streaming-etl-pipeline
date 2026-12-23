@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : cdc-healthcare-streaming-etl-pipeline
+# File        : src/main.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 from datetime import datetime, timezone
 
 from extract import extract_cdc_data
